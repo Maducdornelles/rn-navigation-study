@@ -1,4 +1,4 @@
-package com.navigation
+package com.navigation.app
 
 import android.os.Build
 import android.os.Bundle

@@ -2,6 +2,27 @@
   "expo": {
     "name": "navigation",
     "slug": "navigation",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "scheme": "navigation-app",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.navigation.app",
+      "minSdkVersion": 24,
+      "ndkVersion": "26.1.10909125"
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24,
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          }
+        }
+      ]
+    ]
   }
 }
