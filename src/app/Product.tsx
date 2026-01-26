@@ -3,13 +3,14 @@ import { View } from "react-native"
 
 import { StackRoutesProps } from "@/routes/StackRoutes"
 import { BottomRoutesProps } from "@/routes/BottomRoutes"
+import { DrawerRoutesProps } from "@/routes/DrawerRoutes"
 
 import { Header } from "@/components/Header"
 import { Title } from "@/components/Title"
 import { ButtonIcon } from "@/components/Buttonicon"
 
 
-export function Product({navigation, route}: BottomRoutesProps<"product">){
+export function Product({navigation, route}:DrawerRoutesProps<"product">){
    
 
     return(

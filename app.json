@@ -3,20 +3,24 @@
     "name": "navigation",
     "slug": "navigation",
     "version": "1.0.0",
-    "scheme": "navigation-app",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "navigation-app",
+    "ios": {
+      "supportsTablet": true
+    },
     "android": {
-      "package": "com.navigation.app",
-      "minSdkVersion": 24,
-      "ndkVersion": "26.1.10909125"
+      "package": "com.navigation.app"
     },
     "plugins": [
       "expo-dev-client",
+      "expo-font",
       [
         "expo-build-properties",
         {
           "android": {
-            "minSdkVersion": 24,
+            "minSdkVersion": 26,
             "compileSdkVersion": 35,
             "targetSdkVersion": 35,
             "buildToolsVersion": "35.0.0"
